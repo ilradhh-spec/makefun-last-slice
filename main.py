@@ -9,12 +9,14 @@ Running this program prints one line about the last slice of
 pizza. Everyone has performed the ritual: the polite refusals were
 never about hunger. The line names the real currency of the moment —
 being offered the slice is the prize; eating it is almost an
-embarrassment. One clean antithesis, proverb-shaped.
+embarrassment. One clean antithesis, proverb-shaped. Final polish:
+"the one it was offered to" tightens the parallel — the slice stays
+the subject of both halves, wanted by nobody, offered to everybody.
 """
 
 LINE = (
     "Nobody wants the last slice — everybody just wants to be the "
-    "one who was offered it."
+    "one it was offered to."
 )
 
 

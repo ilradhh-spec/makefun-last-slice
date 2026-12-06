@@ -4,19 +4,23 @@
 [![rank](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5/ilradhh-spec/makefun-last-slice/rank.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-last-slice-one-line-12be72c5)
 [![reward](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5/ilradhh-spec/makefun-last-slice/reward.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-last-slice-one-line-12be72c5)
 
-An entry for make.fun's **"Last Slice, One Line"** bounty. The whole entry, in exactly one line:
+An entry for make.fun's **"Last Slice, One Line"** bounty. The whole sociology of the pizza box, in exactly one line:
 
-> Nobody wants the last slice — everybody just wants to be the one who was offered it.
+> Nobody wants the last slice — everybody just wants to be the one it was offered to.
 
 ## Approach
 
-The last slice is the most negotiated food in any room, and the negotiation is pure theatre: nobody at the table is actually declining out of fullness. The line says the quiet part — the offer is the honour, the slice is just the token — in a balanced antithesis (wants it / was offered it) that reads like a proverb rather than a gag, which is what makes it stick.
+Everyone at the table has performed this ritual: the last slice sits
+there while the polite refusals go around, and not one of them is
+about hunger. The line names the real currency of the moment. Being
+offered the slice is the prize — it means you were thought of first.
+Eating it is almost an embarrassment, proof you wanted it too much.
 
-Runners-up considered:
-
-- "The last slice isn't food; it's a diplomatic incident with cheese."
-- "Take the last slice and you're selfish; leave it, and it glows in the fridge at 2 a.m., plotting."
-- "Eight friends, one slice, and suddenly everyone at the table discovers manners."
+The form is a proverb-shaped antithesis: nobody/everybody, wants/
+offered. The final polish keeps the slice as the subject of both
+halves — "the one it was offered to" — so the sentence balances on
+the slice itself, which is exactly where the whole table's attention
+already is.
 
 ## Run it
 
